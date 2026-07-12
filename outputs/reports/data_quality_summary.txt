@@ -1,0 +1,26 @@
+DATA QUALITY SUMMARY
+========================================
+
+Customers
+--------------------
+Dropped 0 customer rows with unparseable signup_date
+Removed 0 duplicate customer_id rows
+Customers: 7000 -> 7000
+
+Transactions
+--------------------
+Dropped 0 transaction rows with unparseable transaction_date
+Removed 360 duplicate transaction_id rows
+Removed 181 rows with non-positive quantity
+Filled 269 missing discount values with 0.0 (assumption: missing discount means no discount applied)
+Removed 0 rows with non-positive revenue
+Removed 0 rows with negative cost
+Capped 454 extreme revenue values at the 99.5th percentile within category
+Transactions: 90600 -> 90059
+Removed 0 transactions with unknown customer_id
+
+Cleaning assumptions
+--------------------
+- Missing discount values treated as 0 (no discount applied).
+- Revenue outliers capped at 99.5th percentile per product category rather than removed, to preserve legitimate large orders.
+- Rows with non-positive quantity/revenue or negative cost treated as data entry errors and removed.

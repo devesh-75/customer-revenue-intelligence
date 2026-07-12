@@ -1,0 +1,6 @@
+,0
+engine,manual Holt-Winters implementation
+holdout_months,6
+mae,6210301.7
+rmse,7873422.78
+mape_pct,21.94

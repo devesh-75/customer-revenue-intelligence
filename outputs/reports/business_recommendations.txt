@@ -1,0 +1,23 @@
+BUSINESS RECOMMENDATIONS
+============================================================
+
+1. Revenue-at-Risk Priority
+   Rs 149,447,497 in projected 12-month revenue is currently at risk across 448 high-value customers (Gold/Platinum CLV tier) with high or critical churn probability, totaling Rs 43,799,902 of that risk.
+   The 'Cannot Lose Them' segment carries the largest revenue at risk (Rs 25,817,801). Retention offers should be prioritized here first.
+
+2. Segment Targeting
+   The 'At Risk' RFM segment holds 778 customers contributing Rs 36,090,208 in historical revenue (5.9% of total). Personalized win-back campaigns for this group offer the best return relative to acquisition spend.
+
+3. CLV-Driven Investment
+   The 'Platinum' CLV tier averages Rs 419,154 per customer. Retention spend should scale with CLV tier rather than being applied uniformly, since Bronze-tier customers have materially lower expected future value.
+
+4. Churn Model Reliability
+   The gradient boosting model achieved a ROC-AUC of 0.7652 and recall of 0.5429 on held-out data. This is strong enough to prioritize outreach lists but should be paired with human judgment for borderline (Medium Risk) customers.
+
+5. Revenue Outlook
+   The 6-month forecast projects approximately Rs 168,880,411 in cumulative revenue. Given the size of revenue currently at risk, realizing this forecast depends materially on successful retention of Critical and High Risk customers.
+
+6. Operational Actions
+   - Route the top-200 customers in retention_action_list_top200.csv to the retention team this week, ordered by retention_priority_score.
+   - Avoid blanket discounting for Hibernating/Lost segments; their expected future value is too low to justify broad-based offers.
+   - Re-evaluate acquisition channel spend against the CLV each channel produces, not just initial conversion volume.
